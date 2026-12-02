@@ -18,4 +18,21 @@ describe("tokenize", () => {
         expect(() => tokenize("3.1.4")).toThrow();
         expect(() => tokenize("_")).toThrow();
     });
+
+    it("Completes other test 1", () => {
+        expect(texts("2pi")).toEqual(["2", "pi", ""]);
+    });
+
+    it("Completes other test 2", () => {
+        expect(texts("cos(2x)")).toEqual(["cos", "(", "2", "x", ")", ""]);
+    });
+
+    it("Completes other test 3", () => {
+        expect(texts("e^x")).toEqual(["e", "^", "x", ""]);
+    });
+
+    it("Completes other test 4", () => {
+        expect(texts("2 + 1")).toEqual(["2", "+", "1", ""]);
+    });
+
 });

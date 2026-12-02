@@ -86,11 +86,7 @@ export function tokenize(input: string): Token[] {
 
         // This part looks into variables, functions, and constants.
         if(/[a-zA-Z]/.test(char_in_input)){
-            const startingPos = pos;
-            let stringOfVars = "";
-            let token_type: TokenType = "VARIABLE";
 
-            //====
             let matched = false; // This variable is essentially just so we don't get stuck in the for loop.
             for (const str of KNOWN_LETTER_SEQUENCES){
                 if(input.startsWith(str, pos)){
