@@ -12,6 +12,7 @@ export interface Token {
 const FUNCTIONS = new Set(["sin", "cos", "tan", "sqrt", "log", "ln", "abs", "sec", "csc", "cot"]);
 const CONSTANTS = new Set(["e", "pi"]);
 const KNOWN_LETTER_SEQUENCES = [...FUNCTIONS, ...CONSTANTS].sort((a, b) => b.length - a.length);
+// ^^ Sorts known functions and constants by length.
 
 export function tokenize(input: string): Token[] {
     const tokens: Token[] = [];
